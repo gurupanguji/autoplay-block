@@ -7,7 +7,7 @@ Chrome MV3 extension that blocks autoplaying audio and video, including in ifram
 - `src/shared/settings.js`: pure helpers (host normalization, exclusion patterns) plus storage access. Used by the service worker, popup, and options page.
 - `background.js`: service worker. Registers the content script dynamically with `chrome.scripting`, applying the allowlist as `excludeMatches`.
 - `src/popup/`, `src/options/`: toolbar popup and options page.
-- `scripts/build.mjs`: esbuild bundle plus manifest version sync. `scripts/delegate.sh` and `scripts/review.sh`: agent delegation helpers.
+- `scripts/build.mjs`: esbuild bundle plus manifest version sync. Agent delegation runs via `agents-pane delegate` / `agents-pane review` on `$PATH` (configured in `.orchestration.conf`).
 - `tests/`: `node --test` unit tests.
 
 ## Commands
