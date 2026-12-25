@@ -20,5 +20,5 @@ Chrome MV3 extension that blocks autoplaying audio and video, including in ifram
 - Do not make hooks non-configurable. It breaks legitimate sites.
 - Natives must be captured at module load, before page scripts run. `natives.js` is imported first.
 - `declarativeNetRequest` cannot disable content scripts, so it is not used.
-- Specs, plans, and notes go in `.superpowers/` (gitignored). `tasks/` and `.orchestration/` are also gitignored.
+- Plans, specs, delegation tasks, PR bodies, and notes go in `.orchestration/` (gitignored, not `docs/superpowers/`). `.worktrees/`, `.screenshots/`, `.build/`, `build/`, `.superpowers/` (passive catch-all), legacy `tasks/`, and `.env` stay gitignored (`~/.agents/personal/workflow-git.md`).
 - Never commit to `main`. Use a branch and a PR.

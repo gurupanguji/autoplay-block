@@ -5,3 +5,10 @@ node_modules/
 .superpowers/
 .orchestration/
 tasks/
+
+# Agent orchestration, worktrees, and local scratch
+.worktrees/
+.screenshots/
+.build/
+build/
+.env
